@@ -1,0 +1,29 @@
+{
+  "name": "hello-mr-crack",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Hello Mr. Crack — Echoes of the Sky (1955-1962) | 2D Interactive Narrative Game powered by Pixi'VN",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@drincs/pixi-vn": "^1.9.10",
+    "lucide-react": "^0.511.0",
+    "pixi.js": "^8.10.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.4",
+    "@vitejs/plugin-react": "^4.5.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}

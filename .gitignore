@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build & Wrangler caches
+dist/
+.wrangler/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.*
+.dev.vars
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

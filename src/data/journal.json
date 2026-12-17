@@ -1,0 +1,178 @@
+[
+  {
+    "id": "j01",
+    "number": 1,
+    "title": "Connie dan Tiket Mami",
+    "chapter": "Prolog",
+    "body": "Pesawat Lockheed Constellation (KLM) dan pengorbanan keluarga di balik tiket kelas pertama, jauh lebih mahal daripada naik kapal laut.",
+    "isBonus": false
+  },
+  {
+    "id": "j02",
+    "number": 2,
+    "title": "Aachen 1955",
+    "chapter": "Bab 1",
+    "body": "Kota tiga bahasa (Jerman, Belanda, Prancis), sebagian bangunannya masih rusak akibat Perang Dunia II.",
+    "isBonus": false
+  },
+  {
+    "id": "j03",
+    "number": 3,
+    "title": "Mensa Academia",
+    "chapter": "Bab 1",
+    "body": "Kantin mahasiswa Jerman yang murah dan efisien. Tempat Rudy belajar menyeimbangkan gizi dan uang saku DM.",
+    "isBonus": false
+  },
+  {
+    "id": "j04",
+    "number": 4,
+    "title": "Pidato di Bonn",
+    "chapter": "Bab 2",
+    "body": "Bung Karno menekankan kemandirian perhubungan laut dan udara; mahasiswa teknik diharapkan pulang membangun industri sendiri.",
+    "isBonus": false
+  },
+  {
+    "id": "j05",
+    "number": 5,
+    "title": "Piringan Hitam Rudy",
+    "chapter": "Bab 3",
+    "body": "Musik klasik membantunya fokus berjam-jam; kebiasaan tidur singkat yang membuatnya sering lupa tubuhnya perlu istirahat.",
+    "isBonus": false
+  },
+  {
+    "id": "j06",
+    "number": 6,
+    "title": "Kalung Koin Mami",
+    "chapter": "Bab 3",
+    "body": "Bekal darurat dari Mami; uang kiriman dari Indonesia sering terlambat hingga berbulan-bulan, sementara mahasiswa beasiswa menerima dana rutin dari kedutaan.",
+    "isBonus": false
+  },
+  {
+    "id": "j07",
+    "number": 7,
+    "title": "Berdebat dengan Angka, Bukan Ego",
+    "chapter": "Bab 4",
+    "body": "Belajar bahwa kebenaran lebih mudah diterima bila disampaikan dengan hormat.",
+    "isBonus": false
+  },
+  {
+    "id": "j08",
+    "number": 8,
+    "title": "Rindu yang Menguatkan",
+    "chapter": "Bab 4",
+    "body": "Rasa rindu pada ayah dan rumah menjadi bahan bakar, bukan beban.",
+    "isBonus": false
+  },
+  {
+    "id": "j09",
+    "number": 9,
+    "title": "Penjaga Perpustakaan",
+    "chapter": "Bab 5",
+    "body": "Kebaikan orang asing sering datang tepat ketika kamu lupa mengurus dirimu sendiri.",
+    "isBonus": false
+  },
+  {
+    "id": "j10",
+    "number": 10,
+    "title": "PPI Aachen",
+    "chapter": "Bab 5",
+    "body": "Perkumpulan pelajar Indonesia tempat saling berbagi informasi, makan bersama, dan merencanakan hal besar.",
+    "isBonus": false
+  },
+  {
+    "id": "j11",
+    "number": 11,
+    "title": "Katedral Charlemagne",
+    "chapter": "Bab 5",
+    "body": "Pusat kebudayaan Eropa Barat pada masa Charlemagne, kaisar pertama Eropa Barat sejak runtuhnya Romawi Barat.",
+    "isBonus": false
+  },
+  {
+    "id": "j12",
+    "number": 12,
+    "title": "Terowongan Angin",
+    "chapter": "Bab 5",
+    "body": "Alat untuk menguji perilaku aliran udara pada model pesawat.",
+    "isBonus": false
+  },
+  {
+    "id": "j13",
+    "number": 13,
+    "title": "Vorexamen dan Informasi untuk Semua",
+    "chapter": "Bab 6",
+    "body": "Tahap ujian awal sebelum gelar Kandidat-Ingenieur; Rudy bertekad menyebarkan informasi akademik kepada mahasiswa Indonesia lain.",
+    "isBonus": false
+  },
+  {
+    "id": "j14",
+    "number": 14,
+    "title": "Mami dan Sri",
+    "chapter": "Bab 7",
+    "body": "Pengorbanan keluarga di balik studi Rudy. Sri menjadi saksi bagaimana Mami berjuang setelah wafatnya Papi.",
+    "isBonus": false
+  },
+  {
+    "id": "j15",
+    "number": 15,
+    "title": "Crack Progression (Versi Game)",
+    "chapter": "Bab 8",
+    "body": "Retakan pada struktur tumbuh bertahap akibat beban berulang; memahaminya membantu mencegah kecelakaan. (Catatan akurasi: teori retak Habibie yang sebenarnya dikembangkan jauh setelah masa kuliahnya. Game memadatkannya untuk kebutuhan dramatik.)",
+    "isBonus": false
+  },
+  {
+    "id": "j16",
+    "number": 16,
+    "title": "Seminar Pembangunan",
+    "chapter": "Bab 9",
+    "body": "Seminar lima hari yang mengumpulkan pelajar Indonesia di Jerman untuk membahas pembangunan bangsa, dipelopori PPI dengan tim yang bekerja tanpa dana besar.",
+    "isBonus": false
+  },
+  {
+    "id": "j17",
+    "number": 17,
+    "title": "Batas Tubuh",
+    "chapter": "Bab 10",
+    "body": "Infeksi jantung dan TBC tulang memaksa Rudy menunda studi. Tubuh, seperti struktur pesawat, punya batas kelelahan.",
+    "isBonus": false
+  },
+  {
+    "id": "j18",
+    "number": 18,
+    "title": "Ainun",
+    "chapter": "Epilog",
+    "body": "Perempuan yang kelak mendampingi Rudy mewujudkan cita-citanya menjadi mata air kebaikan bagi Indonesia.",
+    "isBonus": false
+  },
+  {
+    "id": "b_frau",
+    "number": null,
+    "title": "Frau Neuefeiend",
+    "chapter": "Bab 1 (Bonus)",
+    "body": "Induk semang di Aachen yang selalu mengetuk pintu kamar Rudy tiap malam untuk memastikan anak muda kurus itu tidak lupa makan.",
+    "isBonus": true
+  },
+  {
+    "id": "b_resep",
+    "number": null,
+    "title": "Resep Nasi Goreng Klub & Kamar",
+    "chapter": "Bab 1 / 5 (Bonus)",
+    "body": "Resep hemat mahasiswa Indonesia di Aachen: nasi hangat, sedikit minyak, bawang, garam, dan solidaritas yang membuat perut kenyang tanpa menguras DM.",
+    "isBonus": true
+  },
+  {
+    "id": "b_buku",
+    "number": null,
+    "title": "Buku Bekas Pertama",
+    "chapter": "Bab 5 (Bonus)",
+    "body": "Buku Aeronautik bekas seharga 4 DM dari pasar loak Aachen—penuh coretan pemilik lama yang justru membuka wawasan baru bagi Rudy.",
+    "isBonus": true
+  },
+  {
+    "id": "b_dokter",
+    "number": null,
+    "title": "Pesan Dokter",
+    "chapter": "Hospital Event (Bonus)",
+    "body": "Istirahat bukan kemewahan, melainkan bagian dari kerja besar.",
+    "isBonus": true
+  }
+]

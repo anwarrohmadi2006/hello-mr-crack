@@ -1,0 +1,2715 @@
+{
+  "meta": {
+    "title": "Hello Mr. Crack",
+    "subtitle": "Echoes of the Sky · Aachen 1955–1962",
+    "team": "Kelompok 5"
+  },
+  "scenes": {
+    "prolog": {
+      "id": "prolog",
+      "chapterId": "prolog",
+      "chapterLabel": "Prolog",
+      "title": "Langit Kemayoran",
+      "era": "Jakarta · April 1955",
+      "showTitleCard": true,
+      "bg": "bg01_bandara_kemayoran",
+      "bgm": "piano_soft",
+      "sfx": "propeller_wind",
+      "sprites": [
+        "mami",
+        "sri",
+        "fanny",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "narration",
+          "text": "Pesawat selalu tampak kecil dari kejauhan. Dari dekat, ia jauh lebih besar daripada semua keraguan yang kubawa."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Mami",
+          "text": "“Jaketnya sudah dipakai? Di sana dinginnya bukan dingin Lembang, Rudy.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Sudah, Mi. Tiga lapis. Kata Sri, jaketnya lebih besar dari Rudy.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Sri",
+          "text": "“Memang benar! Nanti yang kelihatan jaketnya saja, Mas Rudy-nya hilang.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Fanny",
+          "text": "“Hush, Sri. Mas Rudy, jangan lupa kirim kabar.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Mami",
+          "text": "“Mami belikan tiket pesawat ini bukan supaya kamu bergaya. Supaya kamu tidak terlambat kuliah. Kamu paham bedanya?”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Paham, Mi. Uang yang Mami kumpulkan itu bukan uang biasa.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Mami",
+          "text": "“Betul. Itu keringat kita semua. Pakai ilmunya, lalu pulang.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Apa yang Rudy ucapkan kepada Mami?",
+          "options": [
+            {
+              "id": "prolog_a",
+              "label": "“Rudy janji pulang membawa ilmu untuk Indonesia.”",
+              "effects": {
+                "visi": 1
+              }
+            },
+            {
+              "id": "prolog_b",
+              "label": "“Rudy akan menulis surat setiap bulan, Mi.”",
+              "effects": {
+                "flags": {
+                  "janjiSurat": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Mami tersenyum, menahan matanya yang basah. Rudy menggenggam tiketnya lebih erat."
+        },
+        {
+          "type": "sceneChange",
+          "bg": "bg02_halaman_parepare",
+          "filter": "sepia",
+          "sprites": [
+            "papi",
+            "rudy_kecil"
+          ]
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Papi",
+          "text": "“Lihat, Rudy. Itu bukan sihir. Itu hitungan yang tepat.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy kecil",
+          "text": "“Kalau aku belajar menghitung, aku bisa membuatnya, Pi?”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Papi",
+          "text": "“Kalau kamu sungguh-sungguh. Tapi ingat, yang terbang jauh dimulai dari yang mau pulang.”"
+        },
+        {
+          "type": "sceneChange",
+          "bg": "bg01_bandara_kemayoran",
+          "filter": "none",
+          "sprites": [
+            "mami",
+            "rudy_kasual"
+          ]
+        },
+        {
+          "type": "line",
+          "kind": "narration",
+          "text": "Lima hari penerbangan. Satu cita-cita. Dan keluarga yang menjadi taruhannya."
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j01"
+        },
+        {
+          "type": "banner",
+          "title": "HELLO MR. CRACK",
+          "subtitle": "Echoes of the Sky · Aachen 1955–1962"
+        }
+      ],
+      "next": "bab1_1"
+    },
+    "bab1_1": {
+      "id": "bab1_1",
+      "chapterId": "bab1",
+      "chapterLabel": "Bab 1",
+      "title": "Willkommen in Aachen — Kota yang Pernah Terluka",
+      "era": "Aachen · Agustus 1955",
+      "showTitleCard": true,
+      "bg": "bg03_jalanan_aachen",
+      "bgm": "accordion_piano",
+      "sfx": "tram_bell",
+      "sprites": [
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "narration",
+          "text": "Aachen, kota paling barat Jerman, dekat perbatasan Belanda dan Belgia. Kota kelahiran Charlemagne, juga kota yang babak belur dalam pertempuran Oktober 1944."
+        },
+        {
+          "type": "line",
+          "direction": "bergumam",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Gedungnya bolong-bolong seperti kue yang digigit tikus. Tapi orang-orangnya sudah berjalan seperti tak terjadi apa-apa.”"
+        },
+        {
+          "type": "line",
+          "kind": "narration",
+          "text": "Mungkin begitulah cara sebuah bangsa bangkit: bukan dengan melupakan, melainkan dengan terus bekerja."
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j02"
+        }
+      ],
+      "next": "bab1_2"
+    },
+    "bab1_2": {
+      "id": "bab1_2",
+      "chapterId": "bab1",
+      "chapterLabel": "Bab 1",
+      "title": "Rumah Keluarga Neuefeiend",
+      "era": "Aachen · Agustus 1955",
+      "showTitleCard": false,
+      "bg": "bg04_ruang_tamu_neufeiend",
+      "bgm": "accordion_piano",
+      "sprites": [
+        "frau_neuefeiend",
+        "herr_neuefeiend",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Frau Neuefeiend",
+          "text": "“Jadi kamu Herr Habibie. Mein Gott, kamu lebih muda dari yang tertulis di surat.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Saya sembilan belas, Frau Neuefeiend. Hanya kelihatan lebih muda.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Herr Neuefeiend",
+          "text": "“Kamar di atas. Pemanasnya bekerja seperti pegawai negeri: kalau sedang mood.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Frau Neuefeiend",
+          "text": "“Kamu makan teratur? Anak sekurus ini harus diberi makan.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Teratur, Frau. Saya berjanji.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Rudy menjawab dengan jujur atau meyakinkan?",
+          "options": [
+            {
+              "id": "bab1_2_a",
+              "label": "“Saya kadang lupa makan kalau sedang menghitung.”",
+              "effects": {
+                "health": 3,
+                "unlockJournal": "b_frau"
+              },
+              "reaction": {
+                "kind": "action",
+                "text": "Frau Neuefeiend tersenyum hangat dan berjanji mengetuk pintu kamar Rudy tiap malam."
+              }
+            },
+            {
+              "id": "bab1_2_b",
+              "label": "“Tenang, saya bisa mengurus diri sendiri.”",
+              "effects": {},
+              "reaction": {
+                "kind": "action",
+                "text": "Frau Neuefeiend menggeleng ragu sambil menatap tubuh Rudy yang kurus."
+              }
+            }
+          ]
+        }
+      ],
+      "next": "bab1_3"
+    },
+    "bab1_3": {
+      "id": "bab1_3",
+      "chapterId": "bab1",
+      "chapterLabel": "Bab 1",
+      "title": "Mensa Academia & Keng Kie",
+      "era": "Aachen · Agustus 1955",
+      "showTitleCard": false,
+      "bg": "bg05_mensa_academia",
+      "bgm": "accordion_piano",
+      "sfx": "cafeteria",
+      "sprites": [
+        "keng_kie",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Keng Kie",
+          "text": "“Kamu mahasiswa baru dari Indonesia? Aku Keng Kie. Mahasiswa Indonesia di Aachen masih bisa dihitung dengan jari.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Jari tangan atau jari kaki?”"
+        },
+        {
+          "type": "line",
+          "direction": "tertawa",
+          "kind": "dialogue",
+          "speaker": "Keng Kie",
+          "text": "“Kalau kamu terus melucu, nanti kujadikan kenalan resmi. Duduklah.”"
+        },
+        {
+          "type": "tutorial",
+          "title": "Panduan Bertahan Hidup di Aachen",
+          "body": "Health Bar menunjukkan kekuatan tubuh Rudy (0–100). Uang Saku (DM) adalah satu-satunya bekal bulan ini. Setiap pilihan makan mengubah keduanya. Jika Health turun sampai 25 atau kurang, Rudy tak sanggup melanjutkan."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Keng Kie",
+          "text": "“Satu nasihat dari yang lebih tua: melewatkan makan itu bukan menghemat. Itu meminjam dari tubuhmu, dan bunganya tinggi.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Pilih makan siang pertamamu di Mensa Academia:",
+          "options": [
+            {
+              "id": "mensa_lengkap",
+              "label": "Menu lengkap Mensa (sup, kentang, roti, susu)",
+              "costDm": 3,
+              "effects": {
+                "dm": -3,
+                "health": 12
+              },
+              "reaction": {
+                "speaker": "Keng Kie",
+                "text": "“Pilihan pintar. Otak juga butuh bahan bakar.”"
+              }
+            },
+            {
+              "id": "roti_mentega",
+              "label": "Roti dan mentega saja",
+              "costDm": 1,
+              "effects": {
+                "dm": -1,
+                "health": 5
+              },
+              "reaction": {
+                "speaker": "Keng Kie",
+                "text": "“Cukup untuk sore ini, tapi jangan setiap hari, Rud.”"
+              }
+            },
+            {
+              "id": "masak_sendiri",
+              "label": "Masak nasi sendiri di kamar (hemat)",
+              "costDm": 2,
+              "effects": {
+                "dm": -2,
+                "health": 10,
+                "unlockJournal": "b_resep"
+              },
+              "reaction": {
+                "speaker": "Keng Kie",
+                "text": "“Wah, koki kamar! Nanti ajari aku resepnya.”"
+              }
+            },
+            {
+              "id": "teh_panas",
+              "label": "Hanya teh panas",
+              "costDm": 0,
+              "effects": {
+                "dm": 0,
+                "health": -3
+              },
+              "reaction": {
+                "speaker": "Keng Kie",
+                "text": "“Teh bukan makan siang, Rud.”"
+              }
+            },
+            {
+              "id": "lewatkan_makan",
+              "label": "Melewatkan makan",
+              "costDm": 0,
+              "effects": {
+                "dm": 0,
+                "health": -8
+              },
+              "reaction": {
+                "speaker": "Keng Kie",
+                "direction": "menaikkan alis",
+                "text": "“Bagus. Besok kamu pingsan di kuliah Mekanika.”"
+              }
+            },
+            {
+              "id": "restoran",
+              "label": "Makan di restoran",
+              "costDm": 8,
+              "effects": {
+                "dm": -8,
+                "health": 15
+              },
+              "reaction": {
+                "speaker": "Keng Kie",
+                "text": "“Mewah sekali! Jangan lupa kiriman dari rumah masih lama, Rud.”"
+              }
+            }
+          ]
+        },
+        {
+          "type": "checkHealth"
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j03"
+        }
+      ],
+      "next": "bab2"
+    },
+    "bab2": {
+      "id": "bab2",
+      "chapterId": "bab2",
+      "chapterLabel": "Bab 2",
+      "title": "Suara Bung Karno",
+      "era": "Bonn · 1955",
+      "showTitleCard": true,
+      "bg": "bg06_aula_bonn",
+      "bgm": "march_warm",
+      "sprites": [
+        "keng_kie",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Keng Kie",
+          "text": "“Besok Bung Karno berpidato di Bonn untuk para pelajar. Ada rombongan ke sana, ongkosnya lima DM. Kamu ikut?”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Apakah Rudy ikut rombongan mahasiswa ke Bonn?",
+          "options": [
+            {
+              "id": "bab2_a",
+              "label": "Ikut rombongan ke Bonn (−5 DM)",
+              "costDm": 5,
+              "effects": {
+                "dm": -5,
+                "visi": 1
+              },
+              "nextScene": "bab2_bonn"
+            },
+            {
+              "id": "bab2_b",
+              "label": "Tetap di kamar, mengejar bab Mekanika (0 DM)",
+              "costDm": 0,
+              "effects": {
+                "health": -2
+              },
+              "reaction": {
+                "kind": "narration",
+                "text": "Rudy bergadang mengejar bab Mekanika di kamar. Keesokan harinya Keng Kie menceritakan sebagian isi pidato Bung Karno dengan mata berbinar."
+              },
+              "nextScene": "bab3_1"
+            }
+          ]
+        }
+      ],
+      "next": "bab3_1"
+    },
+    "bab2_bonn": {
+      "id": "bab2_bonn",
+      "chapterId": "bab2",
+      "chapterLabel": "Bab 2",
+      "title": "Pidato Bung Karno di Bonn",
+      "era": "Bonn · 1955",
+      "showTitleCard": false,
+      "bg": "bg06_aula_bonn",
+      "bgm": "march_warm",
+      "sprites": [
+        "soekarno",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Bung Karno",
+          "text": "“Saudara-saudara! Indonesia ini kepulauan. Kalau kita tak mampu membuat kapal dan pesawat sendiri, bagaimana kita menyambung pulau yang satu dengan yang lain?”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Bung Karno",
+          "text": "“Karena itu kalian kukirim belajar! Pulang nanti, bawalah kapal dan pesawat, bukan sekadar ijazah!”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Bung Karno",
+          "text": "“Dan satu pesan: jangan sampai terpikat noni-noni! Belajar dulu!” (tawa seisi aula)"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Di sela keriuhan, Bung Karno turun dari podium dan berhenti di depan Rudy yang duduk paling depan."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Bung Karno",
+          "text": "“Kamu ini kecil-kecil, matamu besar sekali. Siapa namamu?”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Rudy, Bung. Habibie. Dari Parepare, lalu Bandung.”"
+        },
+        {
+          "type": "line",
+          "direction": "mencubit pipi Rudy",
+          "kind": "dialogue",
+          "speaker": "Bung Karno",
+          "text": "“Anak kecil ini yang akan membuat pesawat untuk bangsanya. Bapak percaya.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Reaksi Rudy di hadapan Bung Karno?",
+          "options": [
+            {
+              "id": "bab2_r_a",
+              "label": "“Siap, Bung! Rudy tidak akan mengecewakan!”",
+              "effects": {
+                "visi": 1
+              }
+            },
+            {
+              "id": "bab2_r_b",
+              "label": "(Mengangguk haru tanpa kata)",
+              "effects": {
+                "health": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j04"
+        }
+      ],
+      "next": "bab3_1"
+    },
+    "bab3_1": {
+      "id": "bab3_1",
+      "chapterId": "bab3",
+      "chapterLabel": "Bab 3",
+      "title": "Musim Dingin Pertama — Salju Pertama",
+      "era": "Aachen · November 1955",
+      "showTitleCard": true,
+      "bg": "bg07_kamar_rudy",
+      "bgm": "vinyl_classical",
+      "sfx": "vinyl_crackle",
+      "sprites": [
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Rudy melepas sarung tangan dan menengadahkan telapaknya ke jendela yang terbuka."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Jadi inilah Schnee. Di buku ia putih dan lembut. Di tangan ia dingin dan cepat hilang.”"
+        },
+        {
+          "type": "line",
+          "kind": "narration",
+          "text": "Seumur hidupnya, langit hanya pernah menurunkan hujan. Ini hari pertama langit menurunkan pengetahuan baru."
+        },
+        {
+          "type": "line",
+          "direction": "menarik pullover ukuran anak-anak",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Dari toko pakaian anak, karena ukuran dewasa terkecil pun masih menelanku.”"
+        },
+        {
+          "type": "line",
+          "kind": "narration",
+          "text": "Teh di cangkirnya selalu terlalu cepat dingin. Piringan hitam bekas dari pasar loak berputar lagi. Pukul satu malam, matanya masih menolak tidur: sejak kecil ia hanya butuh sekitar empat jam."
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j05"
+        }
+      ],
+      "next": "bab3_2"
+    },
+    "bab3_2": {
+      "id": "bab3_2",
+      "chapterId": "bab3",
+      "chapterLabel": "Bab 3",
+      "title": "Uang Belum Datang",
+      "era": "Aachen · November 1955",
+      "showTitleCard": false,
+      "bg": "bg08_deutsche_bank",
+      "bgm": "vinyl_classical",
+      "sprites": [
+        "herr_vogel",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Herr Vogel",
+          "text": "“Guten Morgen, Junge. Belum ada kiriman atas namamu.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Belum juga, ya. Danke, Herr Vogel.”"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Herr Vogel menatap punggung Rudy. Ini sudah kali ketiga bulan ini."
+        },
+        {
+          "type": "line",
+          "direction": "lirih",
+          "kind": "dialogue",
+          "speaker": "Herr Vogel",
+          "text": "“Anak ini selalu bilang terima kasih bahkan ketika dikecewakan.”"
+        },
+        {
+          "type": "sceneChange",
+          "bg": "bg07_kamar_rudy",
+          "sprites": [
+            "rudy_kasual"
+          ]
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Mami berpesan: kalau uang telat, gadaikan."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Mi, Rudy bahkan belum mengirim kabar yang menyenangkan.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Uang kiriman telat. Apa yang Rudy lakukan?",
+          "options": [
+            {
+              "id": "bab3_a",
+              "label": "Gadaikan kalung koin emas Mami (+45 DM)",
+              "effects": {
+                "dm": 45,
+                "flags": {
+                  "kalungDigadai": true
+                }
+              },
+              "reaction": {
+                "kind": "action",
+                "text": "Rudy menunduk pelan: gadaian itu bukan akhir, hanya jembatan."
+              }
+            },
+            {
+              "id": "bab3_b",
+              "label": "Bertahan, makan seadanya sampai uang tiba (−10 Health)",
+              "effects": {
+                "health": -10
+              },
+              "reaction": {
+                "kind": "action",
+                "text": "Perut lapar menjadi guru yang kejam di tengah musim salju."
+              }
+            },
+            {
+              "id": "bab3_c",
+              "label": "Pinjam ke Keng Kie (+15 DM)",
+              "effects": {
+                "dm": 15,
+                "flags": {
+                  "utangKengKie": true
+                }
+              },
+              "nextScene": "bab3_2_kengkie"
+            }
+          ]
+        },
+        {
+          "type": "coldPenaltyCheck"
+        },
+        {
+          "type": "checkHealth"
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j06"
+        }
+      ],
+      "next": "bab4_1"
+    },
+    "bab3_2_kengkie": {
+      "id": "bab3_2_kengkie",
+      "chapterId": "bab3",
+      "chapterLabel": "Bab 3",
+      "title": "Pinjaman Keng Kie",
+      "era": "Aachen · November 1955",
+      "showTitleCard": false,
+      "bg": "bg07_kamar_rudy",
+      "bgm": "vinyl_classical",
+      "sprites": [
+        "keng_kie",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Keng Kie",
+          "text": "“Ini pinjaman, bukan hadiah. Kalau kubilang hadiah, itu bohong, dan aku tidak suka berbohong untuk orang lapar.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Diterima, Keng. Utang ini kucatat di sini,” (menunjuk dadanya) “dan di buku.”"
+        },
+        {
+          "type": "coldPenaltyCheck"
+        },
+        {
+          "type": "checkHealth"
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j06"
+        }
+      ],
+      "next": "bab4_1"
+    },
+    "bab4_1": {
+      "id": "bab4_1",
+      "chapterId": "bab4",
+      "chapterLabel": "Bab 4",
+      "title": "Kapur di Papan Tulis — Salah Hitung",
+      "era": "Aachen · Desember 1955",
+      "showTitleCard": true,
+      "bg": "bg09_ruang_kuliah",
+      "bgm": "piano_soft",
+      "sprites": [
+        "dieter",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Rudy lapar dan kesabarannya tipis. Dieter terus mengutak-atik hitungan yang jelas keliru."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Dieter, itu salah. Turunan kedua tidak begitu.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Dieter",
+          "text": "“Aku sudah mengerjakannya dua kali, Habibie.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Dua kali salah tetap salah!”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Bagaimana Rudy menanggapi Dieter?",
+          "options": [
+            {
+              "id": "bab4_a",
+              "label": "Ambil kapur dan koreksi langsung di papan: “Begini, lho!”",
+              "effects": {
+                "kerasKepala": 1
+              },
+              "nextScene": "bab4_2a"
+            },
+            {
+              "id": "bab4_b",
+              "label": "Tarik napas, “Kita periksa dari baris pertama bersama-sama?”",
+              "effects": {
+                "health": 2,
+                "visi": 1
+              },
+              "nextScene": "bab4_2b"
+            }
+          ]
+        }
+      ],
+      "next": "bab4_3"
+    },
+    "bab4_2a": {
+      "id": "bab4_2a",
+      "chapterId": "bab4",
+      "chapterLabel": "Bab 4",
+      "title": "Dikejar",
+      "era": "Aachen · Desember 1955",
+      "showTitleCard": false,
+      "bg": "bg09_ruang_kuliah",
+      "bgm": "tension_strings",
+      "sprites": [
+        "dieter",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Dieter mencengkeram kerah Rudy dan menghantamkan kepalan ke dinding. Teman-teman berteriak."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Dieter",
+          "text": "“Anak kecil! Sombong!”"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Rudy berlari keluar kampus. Napasnya berasap. Ia baru berhenti saat kota sudah sepi."
+        },
+        {
+          "type": "line",
+          "direction": "terengah",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Bodoh. Kamu benar-benar bodoh, Rudy. Benar, tapi bodoh.”"
+        },
+        {
+          "type": "applyEffects",
+          "effects": {
+            "health": -5
+          }
+        }
+      ],
+      "next": "bab4_3"
+    },
+    "bab4_2b": {
+      "id": "bab4_2b",
+      "chapterId": "bab4",
+      "chapterLabel": "Bab 4",
+      "title": "Dua Kepala",
+      "era": "Aachen · Desember 1955",
+      "showTitleCard": false,
+      "bg": "bg09_ruang_kuliah",
+      "bgm": "piano_soft",
+      "sprites": [
+        "dieter",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "direction": "menghela napas",
+          "kind": "dialogue",
+          "speaker": "Dieter",
+          "text": "“Baiklah. Dari baris pertama.”"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Mereka menemukan kesalahan di baris ketiga. Dieter terdiam, lalu mengulurkan tangan."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Dieter",
+          "text": "“Terima kasih, Habibie. Jarang ada yang mengoreksi tanpa menghinaku.”"
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j07"
+        }
+      ],
+      "next": "bab4_3"
+    },
+    "bab4_3": {
+      "id": "bab4_3",
+      "chapterId": "bab4",
+      "chapterLabel": "Bab 4",
+      "title": "Menara Gereja",
+      "era": "Aachen · Desember 1955",
+      "showTitleCard": false,
+      "bg": "bg10_alun_alun_gereja",
+      "bgm": "church_bell_piano",
+      "sprites": [
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Rudy duduk di tangga gereja. Dingin menusuk. Perutnya berbunyi."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Papi, di sini tidak ada azan. Tidak ada yang mengaji di ruang tamu.”"
+        },
+        {
+          "type": "line",
+          "kind": "narration",
+          "text": "Yang paling ia rindukan malam itu bukan masakan Mami, melainkan suara Papi yang mengaji sebelum tidur."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Aku tidak akan menyerah, Pi. Tapi boleh kan, aku rindu dulu sebentar?”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Malam ini Rudy memilih:",
+          "options": [
+            {
+              "id": "bab4_3_a",
+              "label": "Pulang, salat, lalu tidur tepat waktu (+8 Health, +1 Visi)",
+              "effects": {
+                "health": 8,
+                "visi": 1
+              }
+            },
+            {
+              "id": "bab4_3_b",
+              "label": "Pulang, langsung belajar sampai subuh (−8 Health, +1 Ilmu)",
+              "effects": {
+                "health": -8,
+                "ilmu": 1
+              }
+            }
+          ]
+        },
+        {
+          "type": "checkHealth"
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j08"
+        }
+      ],
+      "next": "bab5_intro"
+    },
+    "bab5_intro": {
+      "id": "bab5_intro",
+      "chapterId": "bab5",
+      "chapterLabel": "Bab 5",
+      "title": "Peta Aachen",
+      "era": "Aachen · Awal 1956",
+      "showTitleCard": true,
+      "bg": "bg03_jalanan_aachen",
+      "bgm": "piano_bright",
+      "sprites": [
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "narration",
+          "text": "Musim dingin pertama berlalu. Rudy sudah hafal jalan: dari kamar, ke kampus, ke perpustakaan, lalu pulang. Namun, Aachen punya lebih banyak sudut daripada rutinnya."
+        },
+        {
+          "type": "openMap"
+        }
+      ],
+      "next": "bab6_1"
+    },
+    "bab5_loc1": {
+      "id": "bab5_loc1",
+      "chapterId": "bab5",
+      "chapterLabel": "Bab 5 · Peta Aachen",
+      "title": "Perpustakaan Kampus",
+      "era": "Aachen · Awal 1956",
+      "showTitleCard": false,
+      "bg": "bg11_perpustakaan_kampus",
+      "bgm": "piano_soft",
+      "sprites": [
+        "frau_hartmann",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Frau Hartmann",
+          "text": "“Herr Habibie, perpustakaan tutup sepuluh menit lagi. Dan kemarin kamu kuusir paling akhir.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Maaf, Frau. Soal ini belum selesai. Kalau kutinggal, ia akan menghantuiku.”"
+        },
+        {
+          "type": "line",
+          "direction": "menyodorkan bungkusan roti",
+          "kind": "dialogue",
+          "speaker": "Frau Hartmann",
+          "text": "“Makan dulu. Orang yang berhitung dengan perut kosong biasanya salah menjumlah.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Frau Hartmann menyodorkan bungkusan roti:",
+          "options": [
+            {
+              "id": "loc1_a",
+              "label": "Terima rotinya dengan terima kasih (+6 Health)",
+              "effects": {
+                "health": 6
+              }
+            },
+            {
+              "id": "loc1_b",
+              "label": "Tolak sopan, “Saya tidak ingin merepotkan.” (−2 Health, +1 Ilmu)",
+              "effects": {
+                "health": -2,
+                "ilmu": 1
+              }
+            }
+          ]
+        },
+        {
+          "type": "checkHealth"
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j09"
+        },
+        {
+          "type": "returnToMap",
+          "locationId": "loc1"
+        }
+      ],
+      "next": "bab5_map"
+    },
+    "bab5_loc2": {
+      "id": "bab5_loc2",
+      "chapterId": "bab5",
+      "chapterLabel": "Bab 5 · Peta Aachen",
+      "title": "Klubraum PPI",
+      "era": "Aachen · Awal 1956",
+      "showTitleCard": false,
+      "bg": "bg12_klubraum_ppi",
+      "bgm": "piano_bright",
+      "sprites": [
+        "bayek",
+        "sjafaril",
+        "supangkat",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Bayek",
+          "text": "“Nah, ini dia si kecil yang katanya jago Mekanika. Duduk, Rud. Hari ini masak nasi goreng.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Sjafaril",
+          "text": "“Komitmen PPI: kalau ada nasi, tidak ada yang boleh pulang dalam keadaan lapar.”"
+        },
+        {
+          "type": "line",
+          "direction": "sambil mengetik surat dengan tangan yang terluka",
+          "kind": "dialogue",
+          "speaker": "Supangkat",
+          "text": "“Jangan ganggu. Ini surat untuk panitia. Kalau salah ketik, harus mengulang dari awal.”"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Beberapa mahasiswa beasiswa tentara pelajar masih memperlakukan Rudy seperti adik kecil yang tersesat. Rudy mendengar bisik-bisik: “Bukan beasiswa, tapi berani sekali.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Bagaimana Rudy merespons suasana di Klubraum PPI?",
+          "options": [
+            {
+              "id": "loc2_a",
+              "label": "Ikut urunan nasi goreng (−2 DM, +10 Health)",
+              "costDm": 2,
+              "effects": {
+                "dm": -2,
+                "health": 10,
+                "unlockJournal": "b_resep"
+              }
+            },
+            {
+              "id": "loc2_b",
+              "label": "Balas ejekan dengan hitungan, “Saya tak butuh beasiswa untuk menang debat.”",
+              "effects": {
+                "kerasKepala": 1
+              },
+              "reaction": {
+                "kind": "action",
+                "text": "Suasana ruangan mendadak canggung; Rudy memilih kembali tanpa ikut makan."
+              }
+            }
+          ]
+        },
+        {
+          "type": "checkHealth"
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j10"
+        },
+        {
+          "type": "returnToMap",
+          "locationId": "loc2"
+        }
+      ],
+      "next": "bab5_map"
+    },
+    "bab5_loc3": {
+      "id": "bab5_loc3",
+      "chapterId": "bab5",
+      "chapterLabel": "Bab 5 · Peta Aachen",
+      "title": "Katedral Aachen",
+      "era": "Aachen · Awal 1956",
+      "showTitleCard": false,
+      "bg": "bg13_katedral_aachen",
+      "bgm": "choir_soft",
+      "sprites": [
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "narration",
+          "text": "Di sinilah Charlemagne dinobatkan sebagai kaisar, dan raja-raja Romawi Suci dilantik selama berabad-abad. Rudy mendongak, merasa kecil, namun tidak ciut."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Kota ini sudah melihat kerajaan jatuh dan bangkit. Apa yang bisa kuperbuat dalam satu umur?”"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Suara hatinya menjawab dengan nada Papi."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Suara Papi",
+          "text": "“Satu umur cukup, Rudy, kalau tak ada waktunya yang disia-siakan.”"
+        },
+        {
+          "type": "applyEffects",
+          "effects": {
+            "health": 4
+          }
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j11"
+        },
+        {
+          "type": "returnToMap",
+          "locationId": "loc3"
+        }
+      ],
+      "next": "bab5_map"
+    },
+    "bab5_loc4": {
+      "id": "bab5_loc4",
+      "chapterId": "bab5",
+      "chapterLabel": "Bab 5 · Peta Aachen",
+      "title": "Pasar Loak",
+      "era": "Aachen · Awal 1956",
+      "showTitleCard": false,
+      "bg": "bg14_pasar_loak",
+      "bgm": "accordion_piano",
+      "sprites": [
+        "pedagang",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Pedagang",
+          "text": "“Buku Aeronautik bekas, empat Mark. Selimut wol tebal, empat Mark juga. Anak muda, kamu bisa pilih satu.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Pilih satu barang bekas dari lapak:",
+          "options": [
+            {
+              "id": "loc4_a",
+              "label": "Buku Aeronautik bekas (−4 DM, +1 Ilmu)",
+              "costDm": 4,
+              "effects": {
+                "dm": -4,
+                "ilmu": 1,
+                "unlockJournal": "b_buku"
+              }
+            },
+            {
+              "id": "loc4_b",
+              "label": "Selimut wol tebal (−4 DM, kurangi penalti dingin & begadang selanjutnya)",
+              "costDm": 4,
+              "effects": {
+                "dm": -4,
+                "flags": {
+                  "selimutWol": true
+                }
+              }
+            },
+            {
+              "id": "loc4_c",
+              "label": "Lihat-lihat saja dulu (0 DM)",
+              "costDm": 0,
+              "effects": {}
+            }
+          ]
+        },
+        {
+          "type": "returnToMap",
+          "locationId": "loc4"
+        }
+      ],
+      "next": "bab5_map"
+    },
+    "bab5_loc5": {
+      "id": "bab5_loc5",
+      "chapterId": "bab5",
+      "chapterLabel": "Bab 5 · Peta Aachen",
+      "title": "Laboratorium Aerodinamika",
+      "era": "Aachen · Awal 1956",
+      "showTitleCard": false,
+      "bg": "bg15_lab_aerodinamika",
+      "bgm": "piano_soft",
+      "sprites": [
+        "herr_lenz",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Herr Lenz",
+          "text": "“Praktik terowongan angin hanya untuk tingkat lanjut. Tapi kamu boleh menonton.”"
+        },
+        {
+          "type": "line",
+          "direction": "menatap tabung raksasa",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Di dalam sana, udara dipaksa menunjukkan wataknya.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Herr Lenz",
+          "text": "“Benar. Tapi ingat: sayap yang kuat bisa gagal karena retakan kecil yang tak terlihat. Itu yang sering dilupakan mahasiswa.”"
+        },
+        {
+          "type": "applyEffects",
+          "effects": {
+            "ilmu": 1
+          }
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j12"
+        },
+        {
+          "type": "returnToMap",
+          "locationId": "loc5"
+        }
+      ],
+      "next": "bab5_map"
+    },
+    "bab6_1": {
+      "id": "bab6_1",
+      "chapterId": "bab6",
+      "chapterLabel": "Bab 6",
+      "title": "Musim Semi — Ilona",
+      "era": "Aachen · Musim Semi 1956",
+      "showTitleCard": true,
+      "bg": "bg16_taman_aachen_musim_semi",
+      "bgm": "piano_bright",
+      "sprites": [
+        "keng_kie",
+        "arief",
+        "ilona",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Keng Kie",
+          "text": "“Rud, ini Ilona. Keluarganya baru pindah ke Aachen. Dia ingin tahu seperti apa Indonesia.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Ilona",
+          "text": "“Halo, Rudy. Keng Kie bilang kamu satu-satunya orang yang bisa membuat Mekanika terdengar seperti dongeng.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Keng Kie melebih-lebihkan. Mekanika itu cerita, bukan dongeng. Setiap benda punya alasan untuk patah.”"
+        },
+        {
+          "type": "line",
+          "direction": "tertawa",
+          "kind": "dialogue",
+          "speaker": "Ilona",
+          "text": "“Lalu Indonesia? Apa alasannya untuk bertahan?”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Bagaimana Rudy menjawab pertanyaan Ilona?",
+          "options": [
+            {
+              "id": "bab6_1_a",
+              "label": "“Indonesia punya banyak pulau, Ilona. Aku ingin membangun sesuatu yang menyatukan semuanya.”",
+              "effects": {
+                "visi": 1
+              }
+            },
+            {
+              "id": "bab6_1_b",
+              "label": "“Indonesia punya nasi goreng yang akan mengubah hidupmu.”",
+              "effects": {
+                "health": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Ilona",
+          "text": "“Aku tertarik pada keduanya. Mungkin suatu saat kamu bisa menunjukkan.”"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Rudy tersipu. Keng Kie dan Arief saling pandang, tersenyum."
+        }
+      ],
+      "next": "bab6_2"
+    },
+    "bab6_2": {
+      "id": "bab6_2",
+      "chapterId": "bab6",
+      "chapterLabel": "Bab 6",
+      "title": "Kabar dari Tanah Air",
+      "era": "Aachen · 1956",
+      "showTitleCard": false,
+      "bg": "bg07_kamar_rudy",
+      "bgm": "piano_soft",
+      "sprites": [
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "letter",
+          "from": "Fanny — Bandung",
+          "to": "Mas Rudy — Aachen",
+          "date": "Musim Semi 1956",
+          "body": "Mas, Farida akan menikah dengan seorang dokter. Mami minta Mas tidak bersedih. Fanny juga tidak yakin Mas akan bersedih. Hehe."
+        },
+        {
+          "type": "line",
+          "direction": "tersenyum pahit",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Aku memang jarang membalas suratnya. Aku lebih sering bicara dengan rumus.”"
+        },
+        {
+          "type": "line",
+          "kind": "narration",
+          "text": "Ia bersyukur untuknya, dan sedikit menyesali dirinya sendiri."
+        }
+      ],
+      "next": "bab6_3"
+    },
+    "bab6_3": {
+      "id": "bab6_3",
+      "chapterId": "bab6",
+      "chapterLabel": "Bab 6",
+      "title": "Ujian yang Terlewat",
+      "era": "Aachen · 1956",
+      "showTitleCard": false,
+      "bg": "bg17_lorong_kampus",
+      "bgm": "piano_soft",
+      "sprites": [
+        "keng_kie",
+        "mahasiswa_indonesia",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Keng Kie",
+          "text": "“Kalian baru ujian apa?”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Mahasiswa Indonesia",
+          "text": "“Fisika. Vorexamen, syarat untuk gelar Kandidat-Ingenieur.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Syarat apa? Kenapa tidak ada yang memberitahu kami?”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Mahasiswa Indonesia",
+          "text": "“Kami tahu karena tinggal serumah dengan mahasiswa Jerman.”"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Rudy dan Keng Kie saling menatap. Rudy mengepalkan tangan."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Kita ikut ujian periode berikutnya. Dan mulai hari ini, setiap mahasiswa baru Indonesia harus kita beri tahu semuanya. Jangan ada yang tersandung batu yang sama.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Keng Kie",
+          "text": "“Setuju. Kita buat catatan untuk PPI.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Bagaimana Rudy menyiapkan ujian Vorexamen berikutnya?",
+          "options": [
+            {
+              "id": "bab6_3_a",
+              "label": "Belajar intensif, tidur singkat (−6 Health, +1 Ilmu)",
+              "effects": {
+                "health": -6,
+                "ilmu": 1,
+                "coldSensitive": true
+              }
+            },
+            {
+              "id": "bab6_3_b",
+              "label": "Belajar terjadwal dan cukup istirahat (+3 Health)",
+              "effects": {
+                "health": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "applyEffects",
+          "effects": {
+            "visi": 1
+          }
+        },
+        {
+          "type": "checkHealth"
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j13"
+        }
+      ],
+      "next": "bab7_1"
+    },
+    "bab7_1": {
+      "id": "bab7_1",
+      "chapterId": "bab7",
+      "chapterLabel": "Bab 7",
+      "title": "Surat untuk Mami — Meja Belajar",
+      "era": "Aachen · 1956",
+      "showTitleCard": true,
+      "bg": "bg07_kamar_rudy",
+      "bgm": "piano_strings",
+      "sprites": [
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "narration",
+          "text": "Di Bandung, Mami mengatur segalanya agar anaknya tak tahu kesusahannya. Di Aachen, Rudy mengatur segalanya agar ibunya tak tahu kesusahannya. Dua orang yang saling melindungi lewat diam."
+        },
+        {
+          "type": "line",
+          "condition": {
+            "flag": "janjiSurat",
+            "equals": true
+          },
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Aku sudah berjanji menulis tiap bulan, Mi. Tapi apa yang boleh Mami tahu?”"
+        },
+        {
+          "type": "letterChoice",
+          "from": "Rudy — Aachen",
+          "to": "Mami — Bandung",
+          "date": "Aachen, 1956",
+          "prompt": "Apa yang Rudy tuliskan di surat untuk Mami?",
+          "options": [
+            {
+              "id": "bab7_a",
+              "label": "Ceritakan semuanya: uang telat, lapar, dingin (+30 DM, Mami cemas)",
+              "effects": {
+                "dm": 30,
+                "flags": {
+                  "mamiCemas": true,
+                  "suratJalurB": false
+                }
+              }
+            },
+            {
+              "id": "bab7_b",
+              "label": "Hanya ceritakan kuliah dan kabar baik (+1 Visi, −3 Health)",
+              "effects": {
+                "visi": 1,
+                "health": -3,
+                "flags": {
+                  "suratJalurB": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "checkHealth"
+        }
+      ],
+      "next": "bab7_2"
+    },
+    "bab7_2": {
+      "id": "bab7_2",
+      "chapterId": "bab7",
+      "chapterLabel": "Bab 7 · Interlude",
+      "title": "Sudut Pandang Sri",
+      "era": "Bandung · 1956",
+      "showTitleCard": false,
+      "bg": "bg18_dapur_bandung",
+      "bgm": "piano_strings",
+      "sprites": [
+        "mami",
+        "sri"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Sri mengintip Mami yang menghitung uang di meja makan, lalu merapikan lipatan uang itu seolah tak ada beban."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Sri",
+          "text": "“Mi, uangnya cukup untuk bulan ini?”"
+        },
+        {
+          "type": "line",
+          "direction": "tersenyum, menutup dompet",
+          "kind": "dialogue",
+          "speaker": "Mami",
+          "text": "“Cukup untuk Rudy. Itu yang penting.”"
+        },
+        {
+          "type": "line",
+          "direction": "dalam hati",
+          "kind": "dialogue",
+          "speaker": "Sri",
+          "text": "“Mami selalu bilang cukup. Tapi aku tahu cara Mami menghitung: yang untuk kita belakangan.”"
+        },
+        {
+          "type": "line",
+          "kind": "narration",
+          "text": "Dua orang saling menyimpan kesusahan agar yang lain tetap tenang. Pemain melihat sesuatu yang tak diketahui Rudy."
+        },
+        {
+          "type": "applyEffects",
+          "condition": {
+            "flag": "suratJalurB",
+            "equals": true
+          },
+          "effects": {
+            "visi": 1
+          }
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j14"
+        }
+      ],
+      "next": "bab8_1"
+    },
+    "bab8_1": {
+      "id": "bab8_1",
+      "chapterId": "bab8",
+      "chapterLabel": "Bab 8",
+      "title": "Memilih Arah — Persimpangan",
+      "era": "Aachen · September 1957",
+      "showTitleCard": true,
+      "bg": "bg19_ruang_diskusi",
+      "bgm": "piano_soft",
+      "sprites": [
+        "keng_kie",
+        "bayek",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "narration",
+          "text": "September 1957, Rudy akan memperoleh gelar Kandidat-Ingenieur. Setelah itu ia harus memilih penjurusan untuk studi S-2."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Bayek",
+          "text": "“Aku ambil Aerodinamika. Praktiknya banyak, bisa main terowongan angin.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Keng Kie",
+          "text": "“Kamu bagaimana, Rud? Nilaimu bagus di semua bidang.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Masalahnya justru itu. Pesawat tak bisa dibangun satu orang. Industri pesawat itu orkestra, dan Indonesia belum punya satu pun pemain.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Keng Kie",
+          "text": "“Lalu apa yang paling kita butuhkan?”"
+        },
+        {
+          "type": "line",
+          "direction": "menulis di buku",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Yang paling tak boleh gagal: struktur. Pesawat boleh lambat, tapi tak boleh patah.”"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Rudy sempat menulis surat kepada pejabat Kementerian P & K untuk meminta arahan, tetapi tak ada balasan hingga mendekati tenggat."
+        },
+        {
+          "type": "choice",
+          "prompt": "Penjurusan apa yang Rudy ambil untuk S-2?",
+          "options": [
+            {
+              "id": "bab8_1_a",
+              "label": "Konstruksi Pesawat Terbang (+2 Visi, +1 Ilmu)",
+              "effects": {
+                "visi": 2,
+                "ilmu": 1
+              }
+            },
+            {
+              "id": "bab8_1_b",
+              "label": "Aerodinamika (+3 Health)",
+              "effects": {
+                "health": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Apa pun pilihannya, Prof. Berger memanggil Rudy ke laboratorium."
+        }
+      ],
+      "next": "bab8_2"
+    },
+    "bab8_2": {
+      "id": "bab8_2",
+      "chapterId": "bab8",
+      "chapterLabel": "Bab 8",
+      "title": "Laboratorium Prof. Berger",
+      "era": "RWTH Aachen · 1957",
+      "showTitleCard": false,
+      "bg": "bg20_lab_struktur",
+      "bgm": "piano_soft",
+      "sprites": [
+        "prof_berger",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Prof. Berger",
+          "text": "“Herr Habibie, apa yang kamu lihat di panel ini?”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Retakan kecil di dekat lubang keling, Herr Professor.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Prof. Berger",
+          "text": "“Retakan ini baru sepanjang dua milimeter. Menurutmu, kapan ia berhenti?”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Tidak berhenti. Ia akan tumbuh setiap beban datang. Pertanyaannya hanya seberapa cepat.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Prof. Berger",
+          "text": "“Nah. Kalibrasi alat ini sampai kamu melihat bagaimana amplitudo dan frekuensi beban mengubah kecepatan retak. Anggap ini ujian kecil.”"
+        },
+        {
+          "type": "minigameCrack"
+        },
+        {
+          "type": "line",
+          "condition": {
+            "kalibrasi": "sukses_presisi"
+          },
+          "kind": "dialogue",
+          "speaker": "Prof. Berger",
+          "text": "“Kamu tidak hanya mengikuti angka. Kamu merasakannya.”"
+        },
+        {
+          "type": "line",
+          "condition": {
+            "kalibrasi": "sukses_cukup"
+          },
+          "kind": "dialogue",
+          "speaker": "Prof. Berger",
+          "text": "“Tidak masalah. Retakan juga butuh waktu untuk dipahami.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Prof. Berger",
+          "text": "“Ingat, Herr Habibie: retakan tidak pernah muncul tiba-tiba. Ia hanya terlambat dilihat.”"
+        },
+        {
+          "type": "line",
+          "direction": "dalam hati",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Sama seperti masalah bangsa.”"
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j15"
+        }
+      ],
+      "next": "bab9_1"
+    },
+    "bab9_1": {
+      "id": "bab9_1",
+      "chapterId": "bab9",
+      "chapterLabel": "Bab 9",
+      "title": "Generasi Pembangun — Resolusi",
+      "era": "Aachen · 1957–1959",
+      "showTitleCard": true,
+      "bg": "bg12_klubraum_ppi",
+      "bgm": "march_warm",
+      "sprites": [
+        "sjafaril",
+        "bayek",
+        "keng_kie",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "narration",
+          "text": "Akhir 1957, di tanah air para pemimpin sibuk berselisih soal ideologi dan kekuasaan. Di Jerman, sekelompok mahasiswa memutuskan tak ingin hanya menonton."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Sjafaril",
+          "text": "“Kita sudah tanda tangani resolusinya. Pertanyaannya: siapa yang memimpin?”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Bayek",
+          "text": "“Rudy. Dia yang paling nekat.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Nekat saja tidak cukup. Kita butuh seminar yang mempertemukan semua mahasiswa Indonesia di Jerman, membahas modal, ekonomi, teknik, pendidikan, sampai mental bangsa.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Keng Kie",
+          "text": "“Bagus. Tapi uangnya dari mana? Kas PPI hampir kosong.”"
+        },
+        {
+          "type": "line",
+          "direction": "tersenyum lebar",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Belum ada uang bukan alasan menunda. Alasan menunda itu rasa takut.”"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Panitia inti terbentuk: Sjafaril, Supangkat, dan Soegianto sebagai penulis notulen, Keng Kie sebagai bendahara, dan Rudy sebagai penggerak."
+        },
+        {
+          "type": "line",
+          "condition": {
+            "flag": "utangKengKie",
+            "equals": true
+          },
+          "direction": "tersenyum kecil",
+          "kind": "dialogue",
+          "speaker": "Keng Kie",
+          "text": "“Tenang, utangmu yang dulu tidak akan kumasukkan ke kas seminar, Rud.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Bagaimana Rudy mencari dana untuk Seminar Pembangunan?",
+          "options": [
+            {
+              "id": "bab9_a",
+              "label": "Menulis proposal ke para tokoh & pemerhati pendidikan (−4 Health, +1 Visi)",
+              "effects": {
+                "health": -4,
+                "visi": 1
+              }
+            },
+            {
+              "id": "bab9_b",
+              "label": "Patungan anggota PPI, termasuk dirinya (−10 DM, +1 Visi)",
+              "costDm": 10,
+              "effects": {
+                "dm": -10,
+                "visi": 1
+              }
+            },
+            {
+              "id": "bab9_c",
+              "label": "Menunda sampai keuangan lebih baik (+3 Health, −1 Visi)",
+              "effects": {
+                "health": 3,
+                "visi": -1
+              }
+            }
+          ]
+        },
+        {
+          "type": "checkHealth"
+        }
+      ],
+      "next": "bab9_2"
+    },
+    "bab9_2": {
+      "id": "bab9_2",
+      "chapterId": "bab9",
+      "chapterLabel": "Bab 9",
+      "title": "Wardiman Datang",
+      "era": "Aachen · 1958",
+      "showTitleCard": false,
+      "bg": "bg12_klubraum_ppi",
+      "bgm": "march_warm",
+      "sprites": [
+        "wardiman",
+        "supangkat",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Wardiman",
+          "text": "“Aku baru tiba. Kudengar kalian mau membuat seminar besar. Boleh ikut membantu?”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Boleh. Tugasmu: apa pun yang belum ada yang mengerjakan.”"
+        },
+        {
+          "type": "line",
+          "direction": "tertawa",
+          "kind": "dialogue",
+          "speaker": "Wardiman",
+          "text": "“Siapa pun yang menerima tugas itu pasti dapat pekerjaan paling banyak.”"
+        },
+        {
+          "type": "line",
+          "direction": "menunjuk jarinya yang terluka",
+          "kind": "dialogue",
+          "speaker": "Supangkat",
+          "text": "“Kamu belum tahu rasanya. Aku sudah mengetik surat tiap hari sepulang kuliah dengan tangan begini.”"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Panitia tertawa. Rudy menatap mereka satu per satu."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Kalian tahu apa yang membuatku percaya kita bisa? Bukan uang, bukan gelar. Tapi kalian mau repot untuk sesuatu yang bukan untuk diri sendiri.”"
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j16"
+        }
+      ],
+      "next": "bab10_1"
+    },
+    "bab10_1": {
+      "id": "bab10_1",
+      "chapterId": "bab10",
+      "chapterLabel": "Bab 10",
+      "title": "Batas Tubuh — Malam Sebelum Seminar",
+      "era": "Aachen · 1959",
+      "showTitleCard": true,
+      "bg": "bg07_kamar_rudy",
+      "bgm": "tension_strings",
+      "sfx": "cough",
+      "sprites": [
+        "keng_kie",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Rudy menutup mulut dengan sapu tangan. Ada bercak merah. Ia melipatnya cepat."
+        },
+        {
+          "type": "line",
+          "direction": "datang tiba-tiba",
+          "kind": "dialogue",
+          "speaker": "Keng Kie",
+          "text": "“Rud, kamu batuk darah?”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Sedikit. Mungkin kebanyakan debu.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Keng Kie",
+          "text": "“Jangan membohongi orang yang pegang dompet kas PPI, dan mata ini. Besok kamu harus periksa.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Besok seminar. Naskah pidato belum selesai.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Keng Kie",
+          "text": "“Naskah bisa dibacakan orang lain. Tubuhmu tidak bisa diganti.”"
+        },
+        {
+          "type": "choice",
+          "prompt": "Keng Kie meminta Rudy berhenti bekerja malam ini:",
+          "options": [
+            {
+              "id": "bab10_1_a",
+              "label": "Menurut: berhenti menulis dan istirahat (+10 Health)",
+              "effects": {
+                "health": 10,
+                "flags": {
+                  "istirahatBab10": true
+                }
+              },
+              "reaction": {
+                "kind": "narration",
+                "text": "Rudy menyerahkan naskah pidato kepada Sjafaril dan memaksa diri berbaring. Namun kelelahan berbulan-bulan dan infeksi yang telah lama menggerogoti tubuhnya tetap memuncak keesokan harinya."
+              }
+            },
+            {
+              "id": "bab10_1_b",
+              "label": "Menolak: menyelesaikan naskah sampai pagi (−15 Health, +1 Visi)",
+              "effects": {
+                "health": -15,
+                "visi": 1,
+                "coldSensitive": true,
+                "flags": {
+                  "istirahatBab10": false
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "next": "bab10_2"
+    },
+    "bab10_2": {
+      "id": "bab10_2",
+      "chapterId": "bab10",
+      "chapterLabel": "Bab 10",
+      "title": "Hospital Event (1959)",
+      "era": "Rumah Sakit Aachen · 1959",
+      "showTitleCard": false,
+      "bg": "bg21_ruang_rawat_rs",
+      "bgm": "hospital_note",
+      "sfx": "heartbeat",
+      "sprites": [
+        "dr_aumann",
+        "rudy_pasien"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "narration",
+          "text": "Rudy jatuh di tengah persiapan seminar. Dokter menyatakan kondisinya kritis. Teman-temannya dikabari lewat telegram."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Dr. Aumann",
+          "text": "“Jantungnya melemah. Ada infeksi di selaput dan otot jantung. Kaki kanannya membengkak. Kami tidak bisa menjanjikan apa pun malam ini.”"
+        },
+        {
+          "type": "sceneChange",
+          "bg": "bg22_ruangan_dingin",
+          "filter": "cold",
+          "sprites": [
+            "perawat",
+            "rudy_pasien"
+          ]
+        },
+        {
+          "type": "line",
+          "direction": "lirih",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Di mana ini?”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Perawat",
+          "text": "“Jangan bangun dulu, Herr Habibie. Kamu baru kembali.”"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Rudy mengangkat tangannya yang bergetar. Di meja samping ada pulpen dan kertas. Rasa sakit menjalar dari dada dan kaki, tapi ada hal yang lebih mendesak."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Kalau aku harus pergi sekarang, ada yang harus kutulis.”"
+        },
+        {
+          "type": "sumpahHabibie"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Kesadaran Rudy menghilang. Dalam gelap ia melihat Papi tersenyum, lalu Mami memeluknya hangat."
+        },
+        {
+          "type": "sceneChange",
+          "bg": "bg21_ruang_rawat_rs",
+          "filter": "none",
+          "sprites": [
+            "keng_kie",
+            "bayek",
+            "ilona",
+            "rudy_pasien"
+          ]
+        },
+        {
+          "type": "line",
+          "direction": "lega, mata berkaca",
+          "kind": "dialogue",
+          "speaker": "Keng Kie",
+          "text": "“Kamu membuat kami takut, Rud.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Maaf. Aku tidak sengaja mati setengah.”"
+        },
+        {
+          "type": "line",
+          "direction": "tertawa getir",
+          "kind": "dialogue",
+          "speaker": "Bayek",
+          "text": "“Dalam kondisi begini pun kamu masih melucu.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Keng Kie",
+          "text": "“Dokter bilang kakimu mungkin harus dioperasi.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Kalau harus, ya sudah. Satu kaki pun cukup asal otakku masih bekerja.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Keng Kie",
+          "text": "“Ada yang bisa hidup dengan satu kaki dan tetap mengabdi. Tapi jangan terburu-buru memilih itu.”"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Beberapa hari kemudian, kondisi kakinya membaik dan operasi tak jadi diperlukan. Teman-temannya bergantian menjenguk, paling ramai di akhir pekan. Ilona ikut datang, diantar Keng Kie atau Arief."
+        },
+        {
+          "type": "line",
+          "direction": "menaruh bunga kecil",
+          "kind": "dialogue",
+          "speaker": "Ilona",
+          "text": "“Kata Keng Kie, kamu menulis sesuatu di kertas itu.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Janji kepada Ibu Pertiwi. Kalau aku tak sempat menepatinya, setidaknya sudah tertulis.”"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Ilona tersenyum, tak bertanya lebih jauh."
+        },
+        {
+          "type": "choice",
+          "prompt": "Dr. Aumann menyarankan Rudy dirawat di sanatorium pegunungan beberapa bulan:",
+          "options": [
+            {
+              "id": "bab10_2_a",
+              "label": "Menerima: “Studi bisa ditunda, nyawa tidak.” (Health → 60, +1 Visi)",
+              "effects": {
+                "setHealth": 60,
+                "visi": 1,
+                "rs": 1
+              }
+            },
+            {
+              "id": "bab10_2_b",
+              "label": "Menolak: “Saya masih bisa belajar dari tempat tidur.” (Health → 40, −10 DM)",
+              "effects": {
+                "setHealth": 40,
+                "dm": -10,
+                "rs": 1
+              },
+              "reaction": {
+                "kind": "narration",
+                "text": "Dr. Aumann tidak mengizinkan. Setelah Keng Kie membujuk panjang lebar, Rudy akhirnya berangkat juga ke sanatorium."
+              }
+            }
+          ]
+        }
+      ],
+      "next": "bab10_3"
+    },
+    "bab10_3": {
+      "id": "bab10_3",
+      "chapterId": "bab10",
+      "chapterLabel": "Bab 10",
+      "title": "Sanatorium Pegunungan",
+      "era": "Pegunungan Jerman · 1959",
+      "showTitleCard": false,
+      "bg": "bg23_beranda_sanatorium",
+      "bgm": "piano_soft",
+      "sprites": [
+        "dr_aumann",
+        "rudy_pasien"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "condition": {
+            "flag": "hospitalBeforeBab10",
+            "equals": true
+          },
+          "kind": "dialogue",
+          "speaker": "Dr. Aumann",
+          "text": "“Ini bukan peringatan pertama. Kali ini kamu harus mendengarkan.”"
+        },
+        {
+          "type": "line",
+          "kind": "narration",
+          "text": "Berbulan-bulan Rudy berada jauh dari kampus dan teman-temannya. Pagi di bawah selimut di udara bersih, siang bersama pasien lain, hampir tak ada yang menjenguk karena jauh dan mahal."
+        },
+        {
+          "type": "line",
+          "direction": "menulis di buku catatan",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Buku, rumus, teman. Aku merindukan mereka semua. Tapi mungkin inilah cara hidup memintaku belajar diam.”"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Ia tak mengabari Mami. Biarlah Mami mengira anaknya baik-baik saja. Kabar itu sampai juga lewat kenalan keluarga, dan Mami segera mengurus keberangkatan."
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j17"
+        }
+      ],
+      "next": "epilog_1"
+    },
+    "h1_hospital": {
+      "id": "h1_hospital",
+      "chapterId": "h1",
+      "chapterLabel": "Peringatan Kesehatan",
+      "title": "Hospital Event — Batas Kelelahan",
+      "era": "Klinik RWTH Aachen",
+      "showTitleCard": false,
+      "bg": "bg21_ruang_rawat_rs",
+      "bgm": "hospital_note",
+      "sfx": "heartbeat",
+      "sprites": [
+        "dr_aumann",
+        "frau_neuefeiend",
+        "rudy_pasien"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Dr. Aumann",
+          "text": "“Herr Habibie, tubuhmu menyerah sebelum otakmu. Itu urutan yang salah.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Saya hanya sedikit lapar dan kurang tidur, Herr Doktor.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Dr. Aumann",
+          "text": "“Sedikit? Kamu pingsan di tangga kampus. Lain kali, aku akan menulis laporan ke kedutaanmu.”"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Rudy menunduk. Dalam hati ia teringat pesan Mami: jaga badanmu."
+        },
+        {
+          "type": "line",
+          "direction": "muncul di pintu dengan bungkusan makanan",
+          "kind": "dialogue",
+          "speaker": "Frau Neuefeiend",
+          "text": "“Aku sudah bilang, anak sekurus ini harus diberi makan!”"
+        },
+        {
+          "type": "applyEffects",
+          "effects": {
+            "setHealth": 50,
+            "dm": -10,
+            "rs": 1,
+            "flags": {
+              "hospitalBeforeBab10": true
+            }
+          }
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "b_dokter"
+        },
+        {
+          "type": "returnFromHospital"
+        }
+      ],
+      "next": null
+    },
+    "epilog_1": {
+      "id": "epilog_1",
+      "chapterId": "epilog",
+      "chapterLabel": "Epilog",
+      "title": "Bukan Penerbangan Terakhir — Kepulangan",
+      "era": "Jakarta & Bandung · 1962",
+      "showTitleCard": true,
+      "bg": "bg24_jalan_jakarta_1962",
+      "bgm": "piano_strings",
+      "sprites": [
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "narration",
+          "text": "Maret 1962, Rudy pulang ke Indonesia untuk sementara setelah tujuh tahun. Udara dingin Aachen berganti panas khatulistiwa. Pemandangan yang ia tinggalkan ternyata belum banyak berubah."
+        },
+        {
+          "type": "line",
+          "direction": "menatap lewat jendela mobil",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Dua belas tahun sejak pertama kali aku ke Jakarta. Orang-orang masih berjuang hanya untuk makan.”"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Ia membuka jendela, memberi beberapa koin, lalu menutupnya kembali."
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Maka belajarku harus dibayar tuntas.”"
+        },
+        {
+          "type": "sceneChange",
+          "bg": "bg25_ruang_tamu_bandung",
+          "sprites": [
+            "mami",
+            "sri",
+            "fanny",
+            "rudy_kasual"
+          ]
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Mami",
+          "text": "“Kamu kurus sekali.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Mami juga bilang begitu waktu Rudy berangkat.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Mami",
+          "text": "“Dan Mami benar waktu itu, benar juga sekarang.” (memeluk Rudy erat)"
+        },
+        {
+          "type": "line",
+          "condition": {
+            "flag": "mamiCemas",
+            "equals": true
+          },
+          "kind": "dialogue",
+          "speaker": "Mami",
+          "text": "“Surat jujurmu dulu membuat Mami tak tidur. Tapi Mami lebih tak tidur kalau kamu menyimpannya sendiri.”"
+        },
+        {
+          "type": "line",
+          "condition": {
+            "flag": "kalungDigadai",
+            "equals": true
+          },
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Mi, kalung koinnya sempat Rudy gadaikan.”"
+        },
+        {
+          "type": "line",
+          "condition": {
+            "flag": "kalungDigadai",
+            "equals": true
+          },
+          "kind": "dialogue",
+          "speaker": "Mami",
+          "text": "“Mami tahu itu gunanya. Syukur kamu mau memakainya.”"
+        }
+      ],
+      "next": "epilog_2"
+    },
+    "epilog_2": {
+      "id": "epilog_2",
+      "chapterId": "epilog",
+      "chapterLabel": "Epilog",
+      "title": "Ainun",
+      "era": "Bandung · Malam Takbiran 1962",
+      "showTitleCard": false,
+      "bg": "bg26_teras_besari_malam",
+      "bgm": "piano_strings",
+      "sprites": [
+        "ainun",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Ainun",
+          "text": "“Rud, kamu dari tadi bilang mahasiswa Indonesia di Jerman berjuang untuk perubahan. Apa wujud nyata perjuangan itu?”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Kami membuat Seminar Pembangunan. Lima hari, semua mahasiswa Indonesia di Jerman, membahas modal, ekonomi, sampai penyakit mental bangsa: malas, boros, haus kuasa.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Ainun",
+          "text": "“Lalu pesawatmu?”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Pesawat itu menyambung pulau, Nun. Anak di Jakarta dan anak di pedalaman Kalimantan akan punya akses yang sama.”"
+        },
+        {
+          "type": "line",
+          "direction": "tersenyum",
+          "kind": "dialogue",
+          "speaker": "Ainun",
+          "text": "“Kalau pesawatnya jadi, aku ikut terbang. Kalau tidak jadi, aku ikut membantu mengerjakannya.”"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Rudy terdiam. Ucapan itu menjawab pertanyaan yang belum pernah ia tanyakan pada siapa pun."
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j18"
+        },
+        {
+          "type": "line",
+          "kind": "narration",
+          "text": "Setelah menikah pada 12 Mei 1962, Rudy dan Ainun kembali ke Aachen. Rudy masih harus menuntaskan penelitian doktornya; gelar Doktor-Ingenieur baru ia raih pada 1965, dan setelah itu karier di industri pesawat Jerman menantinya."
+        },
+        {
+          "type": "evaluateEnding"
+        }
+      ],
+      "next": "epilog_4"
+    },
+    "bab10_safe": {
+      "id": "bab10_safe",
+      "chapterId": "bab10",
+      "chapterLabel": "Bab 10",
+      "title": "Menjaga Batas Tubuh (1959)",
+      "era": "Kamar Indekos Aachen · 1959",
+      "showTitleCard": false,
+      "bg": "bg07_kamar_rudy",
+      "bgm": "piano_soft",
+      "sprites": [
+        "keng_kie",
+        "rudy_kasual"
+      ],
+      "steps": [
+        {
+          "type": "line",
+          "kind": "narration",
+          "text": "Berkat disiplin menjaga kesehatan selama bertahun-tahun di Aachen, tubuh Rudy berhasil melewati masa kelelahan berat itu tanpa harus dirawat darurat di rumah sakit."
+        },
+        {
+          "type": "line",
+          "direction": "tersenyum lega",
+          "kind": "dialogue",
+          "speaker": "Keng Kie",
+          "text": "“Syukurlah, Rud. Dokter bilang kondisimu tetap stabil karena kamu tidak memaksakan diri melewati batas aman.”"
+        },
+        {
+          "type": "line",
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Tapi rasa letih semalam membuatku sadar satu hal, Kie. Waktu manusia itu terbatas—kalau aku ingin menepati janjiku pada Indonesia, aku harus menuliskannya malam ini juga.”"
+        },
+        {
+          "type": "line",
+          "kind": "action",
+          "text": "Di bawah cahaya lampu meja belajarnya, Rudy mengambil pulpen dan selembar kertas bersih, lalu menuliskan ikrar hidupnya dengan tenang."
+        },
+        {
+          "type": "unlockJournal",
+          "journalId": "j17"
+        }
+      ],
+      "next": "epilog_1"
+    }
+  },
+  "endings": {
+    "TRUE": {
+      "id": "TRUE",
+      "title": "Langit yang Menjawab Janji",
+      "bg": "bg26_teras_besari_malam",
+      "lines": [
+        {
+          "kind": "narration",
+          "text": "Dengan ketelitian ilmu, kesehatan yang tetap terjaga, dan rumus Faktor Habibie yang terkalibrasi presisi, Rudy menyelesaikan studinya di RWTH Aachen dengan kehormatan tertinggi."
+        },
+        {
+          "kind": "narration",
+          "text": "Di malam takbiran Bandung 1962, ia melangkah pulang membawa cinta Ainun dan keyakinan utuh bahwa langit Indonesia akan segera diterbangi pesawat karya bangsanya sendiri."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Cinta, ilmu, dan tubuh yang dijaga dengan bijak adalah tiga sayap yang membuat mimpi tak pernah jatuh.”"
+        }
+      ],
+      "tagline": "Sayap pertama Indonesia lahir dari ilmu yang tekun, cinta yang setia, dan tubuh yang dijaga."
+    },
+    "BEST": {
+      "id": "BEST",
+      "title": "Semangat Pantang Menyerah",
+      "bg": "bg24_jalan_jakarta_1962",
+      "lines": [
+        {
+          "kind": "narration",
+          "text": "Musim dingin yang keras, keterbatasan dana, dan keraguan orang lain tak pernah mampu memadamkan nyala api di dada Rudy."
+        },
+        {
+          "kind": "narration",
+          "text": "Ia menuntaskan riset struktur pesawat dengan gemilang di Aachen dan kembali ke tanah air sebagai insinyur muda yang siap menjawab panggilan zaman."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Rudy",
+          "text": "“Bukan seberapa dingin salju di luar, melainkan seberapa hangat tekad yang kita jaga di dalam dada.”"
+        }
+      ],
+      "tagline": "Musim dingin tak pernah mematahkan tekad seorang perantau yang tahu arah pulangnya."
+    },
+    "GOOD": {
+      "id": "GOOD",
+      "title": "Lentera di Tengah Musim Dingin",
+      "bg": "bg25_ruang_tamu_bandung",
+      "lines": [
+        {
+          "kind": "narration",
+          "text": "Rudy memilih menapaki perantauan dengan keseimbangan—menjaga persahabatan di Klubraum PPI, merawat kesehatannya, dan membalas surat-surat Mami dengan penuh kasih."
+        },
+        {
+          "kind": "narration",
+          "text": "Meski langkahnya tidak terburu-buru, fondasi ilmu dan kehangatan keluarga tetap utuh menyertainya pulang ke Bandung."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Mami",
+          "text": "“Menjaga diri sendiri adalah cara paling jujur untuk menjaga janji kepada orang-orang yang kita cintai.”"
+        }
+      ],
+      "tagline": "Keseimbangan antara ilmu, persahabatan, dan kesehatan adalah bekal terbaik untuk pulang."
+    },
+    "NEUTRAL": {
+      "id": "NEUTRAL",
+      "title": "Jejak Sunyi di Perantauan",
+      "bg": "bg03_jalanan_aachen",
+      "lines": [
+        {
+          "kind": "narration",
+          "text": "Tahun-tahun panjang di Aachen berlalu dalam kesunyian kamar indekos dan ruang kuliah."
+        },
+        {
+          "kind": "narration",
+          "text": "Rudy berhasil menyelesaikan kewajibannya sebagai mahasiswa teknik, namun sebagian besar sketsa besar tentang industri dirgantara Indonesia masih tersimpan rapi di laci meja—menunggu keberanian di babak hidup berikutnya."
+        },
+        {
+          "kind": "narration",
+          "text": "Ada mimpi yang belum sempat terbang hari ini, tetapi jejaknya tetap tinggal di atas kertas."
+        }
+      ],
+      "tagline": "Beberapa mimpi masih terlipat rapi di atas kertas, menunggu keberanian di hari esok."
+    },
+    "BAD": {
+      "id": "BAD",
+      "title": "Mimpi yang Terlepas",
+      "bg": "bg23_beranda_sanatorium",
+      "lines": [
+        {
+          "kind": "narration",
+          "text": "Karena terlalu sering mengabaikan batas tubuh, melewatkan makan, dan memaksakan diri di dinginnya Aachen tanpa jeda, kelelahan berat akhirnya memaksa Rudy menghentikan riset utamanya berulang kali di ruang perawatan."
+        },
+        {
+          "kind": "narration",
+          "text": "Sebuah pengingat lirih bahwa cita-cita setinggi langit pun tak akan pernah tercapai jika tubuh yang menopangnya dibiarkan runtuh."
+        },
+        {
+          "kind": "dialogue",
+          "speaker": "Dr. Aumann",
+          "text": "“Otak boleh berlari menembus awan, tetapi tanpa tubuh yang dijaga, langkah kita berhenti di tengah jalan.”"
+        }
+      ],
+      "tagline": "Cita-cita setinggi langit pun membutuhkan tubuh yang dirawat agar sanggup terbang."
+    }
+  },
+  "mapLocations": [
+    {
+      "id": "loc1",
+      "sceneId": "bab5_loc1",
+      "name": "Perpustakaan Kampus",
+      "subtitle": "Frau Hartmann · Ilmu & Perhatian",
+      "x": 22,
+      "y": 32
+    },
+    {
+      "id": "loc2",
+      "sceneId": "bab5_loc2",
+      "name": "Klubraum PPI",
+      "subtitle": "Solidaritas & Nasi Goreng",
+      "x": 52,
+      "y": 24
+    },
+    {
+      "id": "loc3",
+      "sceneId": "bab5_loc3",
+      "name": "Katedral Aachen",
+      "subtitle": "Aachener Dom · Refleksi",
+      "x": 76,
+      "y": 38
+    },
+    {
+      "id": "loc4",
+      "sceneId": "bab5_loc4",
+      "name": "Pasar Loak",
+      "subtitle": "Buku Bekas atau Selimut Wol",
+      "x": 34,
+      "y": 68
+    },
+    {
+      "id": "loc5",
+      "sceneId": "bab5_loc5",
+      "name": "Lab Aerodinamika",
+      "subtitle": "Terowongan Angin · Herr Lenz",
+      "x": 70,
+      "y": 72
+    }
+  ],
+  "credits": {
+    "historicalFacts": [
+      "B.J. Habibie berangkat ke Jerman pada April 1955 dan kuliah di Aachen. Ia meraih gelar Diplom-Ingenieur pada 1960, pulang sementara ke Indonesia pada 1962, lalu kembali ke Aachen dan meraih gelar Doktor-Ingenieur pada 1965.",
+      "Ia menikah dengan Ainun pada 12 Mei 1962, lalu tinggal di Jerman hingga kembali menetap di Indonesia pada 1978.",
+      "Kisah dalam game ini diadaptasi dari novel Rudy: Kisah Masa Muda Sang Visioner (Gina S. Noer) dengan dramatisasi untuk kebutuhan permainan."
+    ],
+    "dramatizationNote": "Tokoh fiksi (Prof. Berger, Dieter, Frau Hartmann, Herr Vogel, Herr Lenz, Dr. Aumann, Pedagang Pasar Loak) serta seluruh dialog ditulis orisinal untuk kebutuhan game. Teori perambatan retak (Crack Progression) Habibie yang sesungguhnya dikembangkan saat bekerja di industri pesawat Jerman (era HFB/MBB) dan dipadatkan ke masa Aachen untuk kebutuhan dramatisasi.",
+    "teamMembers": [
+      {
+        "name": "Muhammad Diego Romadhona",
+        "nim": "247411006",
+        "role": "Project Lead & Integrasi Modul Game"
+      },
+      {
+        "name": "Muhammad Thoriq Yusron M",
+        "nim": "247411016",
+        "role": "Desain Sistem, Alur Diagram & Struktur Data"
+      },
+      {
+        "name": "Ahmad Ruhayani Azis",
+        "nim": "247411018",
+        "role": "Penulis Cerita, Desain Mekanisme & Balancing"
+      },
+      {
+        "name": "Sandy Fredella Elvaretta",
+        "nim": "247411022",
+        "role": "Desain Karakter 2D, Ilustrasi Cat Air & UI"
+      },
+      {
+        "name": "Anwar Rohmadi",
+        "nim": "247411026",
+        "role": "Quality Assurance, Pengujian & Dokumentasi"
+      }
+    ]
+  }
+}
